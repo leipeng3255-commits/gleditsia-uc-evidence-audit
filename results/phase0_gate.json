@@ -1,0 +1,37 @@
+{
+  "pass_gate": true,
+  "measured": {
+    "OR84": 0.5402125944824606,
+    "OR121": 0.5612501264509929,
+    "delta": -0.03820390879146407,
+    "r": 0.9380515366093817
+  },
+  "target": {
+    "OR84": 0.54,
+    "OR121": 0.561,
+    "delta": -0.038,
+    "r": 0.938
+  },
+  "absolute_differences": {
+    "OR84": 0.00021259448246058188,
+    "OR121": 0.00025012645099287134,
+    "delta": 0.00020390879146407054,
+    "r": 5.1536609381730436e-05
+  },
+  "tolerance": 0.002,
+  "denominators": [
+    550,
+    542,
+    83,
+    205,
+    84,
+    121
+  ],
+  "input_hashes": {
+    "candidate_gene_expression.csv.gz": "2c2230dce9b1c6b7cedb764a39631c83585c195b1ef8ad110a4b0fe736314511",
+    "candidate_z_expression.csv.gz": "3093cb4c3b6bbdee8b45637df5418d5c131be55ec52a0b47bb03f0580e38cef7",
+    "clinical_score_samples.csv": "e12915d36c01ee9d11aec3f5f2c5b51f29b5d76e3ffdf5caafccb67e51c0574e",
+    "frozen_205_gene_groups.csv": "5935b48a60dc003249e88f591128a224b06fe4a4edfe13fe3371d4b48381af52"
+  },
+  "notes": "Treatment arm = frozen pooled active vs placebo coding. Supplied Mayo timing follows original submitted model and is not independently verified."
+}

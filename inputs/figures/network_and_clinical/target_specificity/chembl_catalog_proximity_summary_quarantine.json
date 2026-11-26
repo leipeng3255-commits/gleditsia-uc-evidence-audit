@@ -1,0 +1,34 @@
+{
+  "catalog_target_records": 5869,
+  "strict_catalog_nodes": 5109,
+  "candidate_network_nodes": 293,
+  "candidate_catalog_eligible": 293,
+  "candidate_retained": 285,
+  "candidate_excluded_not_in_strict_catalog": 0,
+  "candidate_dropped_for_exact_degree_pool": 8,
+  "seed_nodes": 87,
+  "observed_distance": 2.1578947368421053,
+  "n_draws": 5000,
+  "random_seed": 20261030,
+  "full_graph_reference": {
+    "mean": 2.3306238596491244,
+    "quantiles": [
+      2.2561403508771947,
+      2.3298245614035107,
+      2.4035087719298267
+    ],
+    "sd": 0.0380448974861907,
+    "z": -4.540138999447042
+  },
+  "chembl_directory_reference": {
+    "mean": 2.2696821052631595,
+    "quantiles": [
+      2.192982456140353,
+      2.2701754385964934,
+      2.347368421052633
+    ],
+    "sd": 0.03882403703811308,
+    "z": -2.87933396290844
+  },
+  "interpretation": "post hoc same retained subset; directory means registered target not assay-matched or measured engagement; no literature bias correction"
+}

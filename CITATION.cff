@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Please cite this release and the original data providers listed in DATA_SOURCES.md."
+title: "Chemical traceability and clinical specificity of candidate targets in a Gleditsia sinensis thorn and ulcerative colitis case study: analysis code and derived data"
+type: software
+version: 1.0.0
+authors:
+  - family-names: Liu
+    given-names: Xinxin
+  - family-names: Zhao
+    given-names: Fang
+  - family-names: Wang
+    given-names: Weiwei
+  - family-names: Chen
+    given-names: Jun
+  - family-names: Peng
+    given-names: Lei
+keywords:
+  - network pharmacology
+  - evidence audit
+  - spectral annotation
+  - ulcerative colitis
+  - reproducibility

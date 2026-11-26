@@ -1,0 +1,3 @@
+# Core clinical replay environment: CPython 3.12.14. R 4.6.1 base/stats is required for original indices and independent model checks.
+numpy==2.3.5
+pandas==2.2.3

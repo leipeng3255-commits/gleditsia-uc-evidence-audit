@@ -1,0 +1,15 @@
+annotation_id,reported_annotation,molecule_chembl_id,strict_activity_ids,strict_document_ids,strict_supported_genes,genes_losing_all_strict_paths_if_removed
+M0508,Quercetin,CHEMBL50,97,62,61,32
+M0543,Kaempferol,CHEMBL150,31,24,25,2
+M0535,Genistein,CHEMBL44,32,22,22,9
+M0436,Fisetin,CHEMBL31574,10,10,8,1
+M0066,Scopoletin,CHEMBL71851,7,3,6,2
+M0477,Daidzein,CHEMBL8145,5,3,5,0
+M0148,L-Phenylalanine,CHEMBL301523,4,4,3,2
+M0019,Neochlorogenic acid,CHEMBL249450,2,2,2,1
+M0216,Magnolol,CHEMBL180920,2,2,2,1
+M0094,3-O-Methylquercetin,CHEMBL163316,1,1,1,0
+M0105,Tamarixetin,CHEMBL226034,1,1,1,0
+M0134,Nicotinic acid,CHEMBL573,2,1,1,0
+M0135,Xanthine,CHEMBL1424,1,1,1,0
+M0328,Harmane,CHEMBL12014,1,1,1,0

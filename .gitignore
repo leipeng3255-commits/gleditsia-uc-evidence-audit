@@ -1,0 +1,13 @@
+.DS_Store
+._*
+__pycache__/
+*.py[cod]
+.venv*/
+.Rhistory
+.RData
+/figure_checks/
+/reproduced/
+/submission_package/
+/submission_qa/
+/figures/
+/qa/

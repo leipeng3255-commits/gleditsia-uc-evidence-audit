@@ -1,0 +1,25 @@
+name: Archive the first public analysis release
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  release:
+    if: github.repository == 'leipeng3255-commits/gleditsia-uc-evidence-audit' && (github.event.created || github.event_name == 'workflow_dispatch') && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Publish the versioned snapshot
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          if gh release view v1.0.0 >/dev/null 2>&1; then
+            echo "The release already exists."
+            exit 0
+          fi
+          gh release create v1.0.0 --target "$GITHUB_SHA" --title "Evidence audit v1.0.0" --notes "Analysis code, frozen inputs and derived results for the Gleditsia sinensis thorn and ulcerative colitis case study. See README.md for reproduction instructions and DATA_SOURCES.md for source-specific rights."
